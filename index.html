@@ -1,0 +1,97 @@
+<title>🧠 Figuras Literarias Quiz - Academia</title>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🧠 Figuras Literarias Quiz - Academia</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="quiz-app">
+        
+        <div id="start-screen">
+            <h1>✨ Figuras Literarias Quiz Pro ✨</h1>
+            
+            <div id="main-menu">
+                <button id="guide-toggle-btn" class="nav-btn menu-btn button-main">📚 Guía de Estudio</button>
+
+                <h2 class="mode-title">Elige tu Desafío</h2>
+                <div class="mode-selection">
+                    <button class="mode-btn button-play" data-mode="single">👤 Un Jugador</button>
+                    <button class="mode-btn button-play" data-mode="multi">⚔️ Dos Jugadores</button> 
+                </div>
+            </div>
+        </div>
+
+        <div id="difficulty-selection" class="hidden">
+            <button id="back-to-mode" class="back-btn">⬅️ Atrás</button>
+            <h2 class="mode-title">Selecciona tu Nivel</h2>
+            <div class="btn-grid difficulty-grid">
+                <button class="diff-btn button-difficulty-9" data-difficulty="Noveno">9° 🟢 (Básico)</button>
+                <button class="diff-btn button-difficulty-10" data-difficulty="Decimo">10° 🟡 (Intermedio)</button>
+                <button class="diff-btn button-difficulty-11" data-difficulty="Once">11° 🟠 (Avanzado)</button>
+                <button class="diff-btn button-difficulty-univ" data-difficulty="Universidad">Experto 🔴 (Completo)</button>
+            </div>
+        </div>
+
+        <div id="game-container" class="hidden">
+            <button id="exit-game-btn" class="back-btn exit-btn">🛑 Abandonar Juego</button>
+            
+            <div id="score-board">
+                <p id="player-turn" class="hidden"></p>
+                
+                <div id="score-multi" class="hidden">
+                    <p>P1: ✅<span id="p1-correct">0</span> / ❌<span id="p1-wrong">0</span></p>
+                    <p>P2: ✅<span id="p2-correct">0</span> / ❌<span id="p2-wrong">0</span></p>
+                </div>
+                <div id="score-single">
+                    <p>✅ Bien: <span id="single-correct">0</span></p>
+                    <p>❌ Mal: <span id="single-wrong">0</span></p>
+                </div>
+            </div>
+
+            <div id="progress-bar-container">
+                <div id="progress-bar-fill"></div>
+                <span id="question-count">1/1</span>
+            </div>
+            <div id="timer-bar-container">
+                <div id="timer-bar-fill"></div>
+            </div>
+
+            <div id="question-container">
+                <h2 id="question-text">Pregunta...</h2>
+                <div id="answer-buttons" class="btn-grid">
+                </div>
+                <button id="next-btn" class="next-btn hidden button-next">Siguiente Pregunta ➡️</button>
+            </div>
+        </div>
+        
+        <div id="results-container" class="hidden">
+            <h2>🎉 ¡Desafío Completado! 🎉</h2>
+            <div id="final-results-display">
+                </div>
+            
+            <div id="error-feedback-container">
+                <h3>Detalle de Errores por Figura</h3>
+                <div id="error-detail-list">
+                    </div>
+                <p id="certification-msg" class="hidden"></p>
+            </div>
+            
+            <button id="restart-btn" class="restart-btn button-main">🔄 Jugar de Nuevo</button>
+        </div>
+
+        <div id="study-guide" class="hidden">
+            <button id="back-from-guide" class="back-btn">⬅️ Atrás</button>
+            <h2>📚 Guía Detallada de Figuras Literarias</h2>
+            <div id="guide-content">
+                </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
